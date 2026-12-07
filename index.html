@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Inventory Bill Tool</title>
+    
+</head>
+<body>
+    
+    <h2 id="NGT">NextGen Tech</h2>
+    
+    <div id="main">
+
+        
+    
+        <div id="topBox">
+            
+                <div id="pI">
+                    <h1>📦 Add New Product</h1>
+                    <p>...................................................................................................................................................................................</p>
+                    <div id="productInventory">
+                        <input id="product_name_id" type="text" placeholder="Product Name">
+                        <input id="price_id" type="number" placeholder="Price">
+                        <input id="quantity_id" type="number" placeholder="Quantity">
+                         <button id="Inventarybutton">Add Product</button>    
+                    </div>
+                   
+                </div>
+              
+            <div id="productdetails">
+                 <h1>📦 Inventory Stock</h1>
+                   <p>...................................................................................................................................................................................</p><br>
+                   <form action="/search" method="get">
+                    
+                <input class="input-with-icon" type="search" name="q" placeholder="Search Product by name..." required>
+               </form>
+                 <table>
+                    <thead   >
+                        <tr>
+                            <th>S.no</th>
+                            <th>Product Name</th>
+                            <th>Price</th>
+                            <th>Stock</th>
+                            <th style="padding-left: 90px;" >Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="productdetails1">
+        
+                    </tbody>
+                </table>
+            
+            </div>
+               
+        </div>
+        
+        <div id="bottomBox">
+            
+        
+            <div id="billTable" class="bill-container">
+                <h1>📋 Create Bill</h1><br>
+                  <p>................................................................................................</p><br><br>
+
+                <div class="form-group">
+                    <select id="selectProduct">
+                        <option value="">Select Product</option>
+                      
+                    </select>
+                   <button type="submit" class="btn-bill">Add to Bill</button>           
+                </div>
+            </div>
+
+        
+            <div id="showtable">
+                <h1>📋 Customer Invoice</h1><br>
+                  <p>..........................................................................................................</p>
+                <div class="bill-details-wrapper">
+                    <div id="showtableseconddiv">
+                        <table>
+                    
+                    <thead   >
+                        <tr >
+                            <th >Item</th>
+                            <th>Price</th>
+                            <th>Qty</th>
+                            <th>Total</th>
+                            <th id="action" >Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="showtablefirstdiv" >
+                       
+                    
+                    </tbody>
+                  
+                </table>
+                       <p>............................................................................................................</p><br>
+                    <div id="Customerinvoice">
+                         <ul>
+                        <li id="subtotalDisplay">Subtotal:-</li>
+                        <li>GST(%):-</li>
+                        <li>Discount(%):-</li>
+                    </ul>
+                    <p><b>_________________________________________________________</b></p> <br>
+                    <p style="font-size: 24px;"><b>Grand Total:-</b></p><br>
+                   </div>
+                    <button id="cl_btn"  >Clear Bill</button>
+                    <button id="pr_btn">🖨️ Print Invoice</button>
+                   
+                      
+                    </div> 
+                   
+                </div>
+            </div>
+            
+        </div> 
+        
+    </div> 
+
+    <script src="script.js"></script>  
+</body>
+</html>

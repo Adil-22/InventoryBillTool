@@ -1,0 +1,317 @@
+
+@import url('https://googleapis.com');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+
+body {
+    background-color: #b8efec;
+      /* color: #f1f5f9; */
+    padding: 2.5rem;
+    -webkit-font-smoothing: antialiased;
+}
+
+
+#NGT {
+    color: white; 
+    font-size: 1.75rem;
+    font-weight: 800;
+    margin: 0 auto 3rem auto; 
+    letter-spacing: 0.05em;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, #1e294b, #0f172a); 
+     padding: 0.75rem 2.5rem;
+    border-radius: 12px;
+    border: 1px solid #38bdf8; 
+    width: 550px;
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.15); 
+}
+
+#main {
+    display: flex;
+    flex-direction: row;
+    gap: 2.5rem;
+    align-items: flex-start;
+}
+
+
+#topBox {
+    flex: 1.4; 
+    display: flex;
+    flex-direction: column;
+    padding: 2.25rem;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+
+}
+
+#bottomBox {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+
+
+
+ #billTable, #showtable {
+    background-color: white; 
+    border: 1px solid #3a506b; 
+    border-radius: 16px;
+    padding: 2.25rem;
+    box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+#product:hover, #billTable:hover, #showtable:hover {
+    border-color: #38bdf8; 
+}
+
+
+h2 {
+    font-size: 1.15rem;
+    color:black;
+    margin-bottom: 1.75rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+}
+
+
+#pI {
+    background-color: white;
+    display: flex;
+    padding: 10px;
+    padding-bottom: 10px;
+    border-radius: 15px;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+      box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+}
+
+#productInventory {
+    display: flex;
+    color: white;
+    flex-direction: row; 
+    gap: 1rem;
+}
+#quantity_id{
+    width: 100px;
+}
+form input{
+    height: 55px;
+    width: 100%;
+    background-color: whitesmoke; 
+   border-radius: 5px;
+}
+.input-with-icon {
+  width: 100%;
+  padding: 10px 15px 10px 40px; 
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  
+  
+  background-image: url('download.png'); 
+  background-size: 18px;               
+  background-repeat: no-repeat;        
+  background-position: 12px center;    
+}
+
+
+
+input[type="text"], input[type="number"], select {
+    width: 150%;
+    height:3rem;
+    padding: 0.5rem 1rem;
+   
+    border-radius: 10px;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+input::placeholder {
+    color: rgb(107, 105, 105);
+}
+
+
+#Inventarybutton, .btn-bill {
+   background-color: blue;
+    color: #ffffff;
+    border: 2px solid black;
+    height: 3rem;
+    padding: 0 1.5rem;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+    box-shadow: 0 4px 14px rgba(2, 132, 199, 0.3);
+}
+
+#Inventarybutton:hover, .btn-bill:hover {
+    /* background: linear-gradient(135deg, #0369a1, #075985);
+    box-shadow: 0 6px 20px rgba(56, 189, 248, 0.4);
+    transform: translateY(-1px); */
+}
+
+
+.form-group {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+#selectProduct { flex: 2; }
+#billQty { flex: 0.8; }
+.btn-bill { flex: 1.2; }
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 2.25rem;
+    font-size: 0.95rem;
+}
+
+#productdetails th {
+    background-color: #0b1329;
+    color: white;
+    font-weight: 600;
+    text-align: left;
+    padding: 1rem;
+    border-bottom: 2px solid #3a506b;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+}
+
+#productdetails1 td {
+    padding: 1.1rem 1rem;
+    border-bottom: 1px solid #3a506b;
+    color: black;
+}
+#productdetails {
+    background-color:white;
+    border-radius: 16px;
+    
+    padding: 10px;
+      box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.3), 0 8px 10px -6px rgba(0, 0, 0, 0.3);
+}
+
+
+#productdetails1 tr:hover {
+    background-color: rgba(255, 255, 255, 0.02);
+}
+
+
+#button, #delete {
+    padding: 6px 14px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    font-weight: 600;
+    transition: all 0.15s ease;
+}
+
+#button { 
+    background-color: rgba(16, 185, 129, 0.1); 
+    color: #89eac7;
+    border-color: rgba(246, 81, 15, 0.3);
+} 
+
+#delete { 
+    background-color: rgba(239, 68, 68, 0.1); 
+    color: #f87171;
+    border-color: rgba(239, 68, 68, 0.3);
+} 
+
+#button:hover { background-color: #10b981; color: #ffffff; }
+#delete:hover { background-color: #ef4444; color: #ffffff; }
+
+
+#showtable h4 {
+    font-size: 1.1rem;
+    color: #ffffff;
+    border-bottom: 1px solid #3a506b;
+    padding-bottom: 0.85rem;
+    margin-bottom: 1.5rem;
+}
+
+.bill-details-wrapper tr th {
+   
+    background-color: #0b1329;
+    height: 50px;
+   
+    padding-right: 50px;
+    color: white;
+  
+}
+#showtableseconddiv ul {
+    list-style: none;
+}
+#Customerinvoice ul li{
+
+  color:black;
+}
+#cl_btn{
+    background-color: #DC3545;
+    color: white;
+    font-size: 16px;
+    font-weight: 200;
+    height: 38px;
+    width: 250px;
+    border-radius: 10px;
+    border: 2px solid black;
+    cursor: pointer;
+
+}
+#pr_btn{
+     background-color:blue;
+     cursor: pointer;
+    color: white;
+    font-size: 16px;
+    font-weight: 200;
+    height: 38px;
+    width: 250px;
+    border-radius: 10px;
+    border: 2px solid black;
+
+}
+
+#showtableseconddiv li {
+    margin-bottom: 0.5rem;
+    font-size: 1rem;
+    color: #94a3b8;
+}
+
+#showtableseconddiv li strong {
+    color: #ffffff;
+}
+
+#showtablefirstdiv {
+    font-size: .9rem;
+    font-weight: 20;
+    
+    color:black; 
+   
+}
+
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
